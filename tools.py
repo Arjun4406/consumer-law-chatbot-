@@ -11,13 +11,13 @@ TOOLS=[
         "type":"function",
         "function":{
             "name":"get_curr_time",
-            "description":"return the current time of a city or location",
-            "parameter":{
+            "description":"Returns the current local time of a city or location. Defaults to India if no location is provided.",
+            "parameters":{
                 "type":"object",
                 "properties":{
                     "location":{
                         "type":"string",
-                        "description":"city name for which user need current time if no location then default Asia/Kolkata"
+                        "description":"IANA timezone name, e.g. Asia/Kolkata, America/Los_Angeles, America/New_York"
                     }
                 }
             }, 
