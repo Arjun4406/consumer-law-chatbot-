@@ -12,3 +12,5 @@ env/
 # Environment variables and API keys
 .env
 
+.streamlit
+chromaDB
